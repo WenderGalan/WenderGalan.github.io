@@ -5,21 +5,40 @@
 @tailwind utilities;
 
 :root {
-  --color-primary: blue;
+  --color-primary: #0284c7;
 }
 
 html {
   scroll-behavior: smooth;
+  scroll-padding-top: 5rem;
 }
 
 @layer base {
   body {
-    @apply bg-white text-slate-900 antialiased;
+    @apply bg-white font-sans text-slate-900 antialiased;
   }
 
   .dark body {
     @apply bg-slate-950 text-slate-100;
   }
+
+  ::selection {
+    @apply bg-sky-600 text-white;
+  }
+}
+
+/* Subtle technical grid behind the hero, in both themes. */
+.bg-grid {
+  background-image:
+    linear-gradient(to right, rgb(148 163 184 / 0.14) 1px, transparent 1px),
+    linear-gradient(to bottom, rgb(148 163 184 / 0.14) 1px, transparent 1px);
+  background-size: 44px 44px;
+}
+
+.dark .bg-grid {
+  background-image:
+    linear-gradient(to right, rgb(148 163 184 / 0.09) 1px, transparent 1px),
+    linear-gradient(to bottom, rgb(148 163 184 / 0.09) 1px, transparent 1px);
 }
 
 .reveal {
@@ -34,7 +53,13 @@ html {
 }
 
 @media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
   .reveal {
+    opacity: 1;
+    transform: none;
     transition: none;
   }
 }

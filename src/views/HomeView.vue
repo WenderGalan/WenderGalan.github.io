@@ -1,10 +1,10 @@
 <template>
   <div>
     <HeroSection />
-    <AboutSection />
     <SkillsSection />
-    <ExperienceSection />
     <ProjectsSection />
+    <ExperienceSection />
+    <AboutSection />
     <ContactSection />
   </div>
 </template>

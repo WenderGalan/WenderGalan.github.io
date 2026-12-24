@@ -4,32 +4,54 @@
     "skills": "Skills",
     "experience": "Experience",
     "projects": "Projects",
-    "contact": "Contact"
+    "contact": "Contact",
+    "toggleTheme": "Toggle dark/light theme",
+    "toggleLanguage": "Switch language",
+    "toggleMenu": "Toggle menu",
+    "home": "Wender Galan — home"
   },
   "hero": {
     "greeting": "Hello, I'm",
     "name": "Wender Galan",
     "subtitle": "Full Stack Developer",
-    "supporting": "Passionate about building elegant and efficient solutions.\nTransforming ideas into clean code and amazing experiences.",
+    "supporting": "I build scalable web applications end to end — microservices and CI/CD pipelines on the back end, clean Vue.js interfaces on the front end. Based in Campo Grande, Brazil, working remotely since 2017.",
     "primaryCta": "View Projects",
     "secondaryCta": "Get in touch",
     "scroll": "Scroll",
     "resumeCta": "Resume",
-    "resumeUrl": "https://docs.google.com/document/d/1L5pxnw6JOBTsEEPyEmaw2D38GLowoLfhGOpaVMLYzNk/edit?usp=sharing"
+    "resumeUrl": "https://docs.google.com/document/d/1L5pxnw6JOBTsEEPyEmaw2D38GLowoLfhGOpaVMLYzNk/edit?usp=sharing",
+    "eyebrow": "// hello, world",
+    "roleLine": "Full Stack Developer // Java & Vue.js",
+    "coreStackLabel": "Core stack",
+    "photoAlt": "Photo of Wender Galan",
+    "githubCta": "GitHub",
+    "codeLabel": "Code snippet summarising Wender's profile",
+    "available": "Campo Grande, MS · Remote since 2017"
   },
   "about": {
     "title": "About",
-    "paragraphOne": "I'm a full stack developer with experience building modern, scalable web applications. My programming journey started in 2017, and since then I've been improving my skills across a variety of technologies.",
-    "paragraphTwo": "I'm passionate about clean code, best development practices, and solving complex problems elegantly. I believe technology should serve people, making their lives simpler and more productive."
+    "paragraphOne": "Full stack developer since 2017. I have shipped back-end services in Java and Spring, front ends in Vue.js and TypeScript, and the DevOps around them — Docker, Kubernetes, Jenkins and cloud on AWS and Azure.",
+    "paragraphTwo": "I care about clean code and software that makes people's work simpler, from microservice architecture down to the last screen detail.",
+    "eyebrow": "// 04. about",
+    "facts": {
+      "locationLabel": "Location",
+      "locationValue": "Campo Grande, MS · Brazil",
+      "workLabel": "Work",
+      "workValue": "Remote since 2017",
+      "languagesLabel": "Languages",
+      "languagesValue": "Portuguese (native) · English (intermediate)",
+      "focusLabel": "Focus",
+      "focusValue": "Java/Spring back end · Vue.js/TypeScript front end"
+    }
   },
   "skills": {
-    "title": "Skills",
+    "title": "Stack",
     "categories": {
       "backend": "Back-end",
       "frontend": "Front-end",
       "databases": "Databases",
-      "devops": "DevOps",
-      "tools": "Tools and Methodologies"
+      "devops": "DevOps & Cloud",
+      "tools": "Tools"
     },
     "languages": {
       "title": "Languages",
@@ -37,7 +59,9 @@
         "portuguese": "Portuguese - Native",
         "english": "English - Intermediate"
       }
-    }
+    },
+    "eyebrow": "// 01. stack",
+    "subtitle": "Technologies I use every day, grouped by where they sit in the system."
   },
   "experience": {
     "title": "Experience",
@@ -67,11 +91,33 @@
         "location": "Campo Grande, MS",
         "description": "Responsible for computer maintenance and formatting. Implemented innovative solutions such as automatic maintenance software installation, resulting in a 30% reduction in technical support requests, improving operational efficiency and user satisfaction."
       }
-    }
+    },
+    "eyebrow": "// 03. experience",
+    "subtitle": "From IT trainee in 2017 to software engineer building microservices today."
   },
   "projects": {
     "title": "Featured Projects",
-    "cta": "View on GitHub"
+    "cta": "View on GitHub",
+    "eyebrow": "// 02. projects",
+    "subtitle": "Selected work from my GitHub — fixed list for now, more in the profile.",
+    "featuredBadge": "Featured",
+    "items": {
+      "atendia": {
+        "name": "AtendIA",
+        "description": "WhatsApp customer service hub for small businesses: conversations, AI automation, orders, deliveries and metrics in a single responsive, installable PWA dashboard.",
+        "imageAlt": "AtendIA conversations dashboard"
+      },
+      "orcapro": {
+        "name": "OrçaPRO",
+        "description": "Modern system for managing quotes, clients and service schedules, focused on productivity, organisation and strategic data visualisation.",
+        "imageAlt": "OrçaPRO logo"
+      },
+      "other": {
+        "name": "Other Projects",
+        "description": "Explore more projects, experiments and open-source work on my GitHub profile.",
+        "imageAlt": "Code on a screen"
+      }
+    }
   },
   "contact": {
     "title": "Contact",
@@ -81,7 +127,8 @@
     "locationValue": "Campo Grande, MS · Brazil",
     "whatsappLabel": "WhatsApp",
     "whatsappValue": "+55 67 98112-1278",
-    "whatsappMessage": "Hi! I came from the website and would like to talk to you."
+    "whatsappMessage": "Hi! I came from the website and would like to talk to you.",
+    "eyebrow": "// 05. contact"
   },
   "footer": {
     "copyright": "© {year} Wender Galan. All rights reserved."

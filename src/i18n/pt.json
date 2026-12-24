@@ -4,32 +4,54 @@
     "skills": "Habilidades",
     "experience": "Experiência",
     "projects": "Projetos",
-    "contact": "Contato"
+    "contact": "Contato",
+    "toggleTheme": "Alternar tema claro/escuro",
+    "toggleLanguage": "Trocar idioma",
+    "toggleMenu": "Abrir/fechar menu",
+    "home": "Wender Galan — início"
   },
   "hero": {
     "greeting": "Olá, eu sou",
     "name": "Wender Galan",
     "subtitle": "Desenvolvedor Full Stack",
-    "supporting": "Apaixonado por criar soluções elegantes e eficientes.\nTransformando ideias em código limpo e experiências incríveis.",
+    "supporting": "Construo aplicações web escaláveis de ponta a ponta — microsserviços e pipelines de CI/CD no back-end, interfaces Vue.js limpas no front-end. De Campo Grande, MS, trabalhando remoto desde 2017.",
     "primaryCta": "Ver Projetos",
     "secondaryCta": "Entrar em contato",
     "scroll": "Role",
     "resumeCta": "Currículo",
-    "resumeUrl": "https://docs.google.com/document/d/1uf6Im_ctS5AUx3LhbWsdkNSV9HNgDDvtctZC4l1dJEY/edit?usp=sharing"
+    "resumeUrl": "https://docs.google.com/document/d/1uf6Im_ctS5AUx3LhbWsdkNSV9HNgDDvtctZC4l1dJEY/edit?usp=sharing",
+    "eyebrow": "// olá, mundo",
+    "roleLine": "Desenvolvedor Full Stack // Java & Vue.js",
+    "coreStackLabel": "Stack principal",
+    "photoAlt": "Foto de Wender Galan",
+    "githubCta": "GitHub",
+    "codeLabel": "Trecho de código resumindo o perfil do Wender",
+    "available": "Campo Grande, MS · Remoto desde 2017"
   },
   "about": {
     "title": "Sobre",
-    "paragraphOne": "Sou um desenvolvedor full stack com experiência em criar aplicações web modernas e escaláveis. Minha jornada na programação começou em 2017, e desde então venho aprimorando minhas habilidades em diversas tecnologias.",
-    "paragraphTwo": "Tenho paixão por código limpo, boas práticas de desenvolvimento e por resolver problemas complexos de forma elegante. Acredito que a tecnologia deve servir às pessoas, tornando suas vidas mais simples e produtivas."
+    "paragraphOne": "Desenvolvedor full stack desde 2017. Já entreguei serviços back-end em Java e Spring, front-ends em Vue.js e TypeScript e o DevOps ao redor — Docker, Kubernetes, Jenkins e nuvem em AWS e Azure.",
+    "paragraphTwo": "Valorizo código limpo e software que simplifica o trabalho das pessoas, da arquitetura de microsserviços ao último detalhe da tela.",
+    "eyebrow": "// 04. sobre",
+    "facts": {
+      "locationLabel": "Localização",
+      "locationValue": "Campo Grande, MS · Brasil",
+      "workLabel": "Trabalho",
+      "workValue": "Remoto desde 2017",
+      "languagesLabel": "Idiomas",
+      "languagesValue": "Português (nativo) · Inglês (intermediário)",
+      "focusLabel": "Foco",
+      "focusValue": "Back-end Java/Spring · Front-end Vue.js/TypeScript"
+    }
   },
   "skills": {
-    "title": "Habilidades",
+    "title": "Stack",
     "categories": {
       "backend": "Back-end",
       "frontend": "Front-end",
       "databases": "Bancos de Dados",
-      "devops": "DevOps",
-      "tools": "Ferramentas e Metodologias"
+      "devops": "DevOps & Cloud",
+      "tools": "Ferramentas"
     },
     "languages": {
       "title": "Idiomas",
@@ -37,7 +59,9 @@
         "portuguese": "Português - Nativo",
         "english": "Inglês - Intermediário"
       }
-    }
+    },
+    "eyebrow": "// 01. stack",
+    "subtitle": "Tecnologias que uso no dia a dia, agrupadas pelo papel de cada uma no sistema."
   },
   "experience": {
     "title": "Experiência",
@@ -67,11 +91,33 @@
         "location": "Campo Grande, MS",
         "description": "Responsável pela manutenção e formatação de computadores. Implementei soluções inovadoras como instalação de software de manutenção automática, resultando em redução de 30% nas solicitações de suporte técnico, melhorando eficiência operacional e satisfação dos usuários."
       }
-    }
+    },
+    "eyebrow": "// 03. experiência",
+    "subtitle": "De estagiário de TI em 2017 a engenheiro de software construindo microsserviços hoje."
   },
   "projects": {
     "title": "Projetos em Destaque",
-    "cta": "Ver no GitHub"
+    "cta": "Ver no GitHub",
+    "eyebrow": "// 02. projetos",
+    "subtitle": "Trabalhos selecionados do meu GitHub — lista fixa por enquanto, mais no perfil.",
+    "featuredBadge": "Destaque",
+    "items": {
+      "atendia": {
+        "name": "AtendIA",
+        "description": "Central de atendimento via WhatsApp para pequenos negócios: conversas, automação com IA, pedidos, entregas e indicadores em um painel único, responsivo e instalável como PWA.",
+        "imageAlt": "Painel de conversas do AtendIA"
+      },
+      "orcapro": {
+        "name": "OrçaPRO",
+        "description": "Sistema moderno de gestão de orçamentos, clientes e agenda de serviços, com foco em produtividade, organização e visualização estratégica de dados.",
+        "imageAlt": "Logo do OrçaPRO"
+      },
+      "other": {
+        "name": "Outros Projetos",
+        "description": "Explore mais projetos, experimentos e trabalhos de código aberto no meu perfil do GitHub.",
+        "imageAlt": "Código em uma tela"
+      }
+    }
   },
   "contact": {
     "title": "Contato",
@@ -81,7 +127,8 @@
     "locationValue": "Campo Grande, MS · Brasil",
     "whatsappLabel": "WhatsApp",
     "whatsappValue": "+55 67 98112-1278",
-    "whatsappMessage": "Olá! Vim pelo site e gostaria de falar com você."
+    "whatsappMessage": "Olá! Vim pelo site e gostaria de falar com você.",
+    "eyebrow": "// 05. contato"
   },
   "footer": {
     "copyright": "© {year} Wender Galan. Todos os direitos reservados."
